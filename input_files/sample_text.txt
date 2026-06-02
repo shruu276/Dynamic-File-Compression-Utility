@@ -1,0 +1,25 @@
+Project: Dynamic File Compression Utility
+Author: Student Developer
+Date: June 2026
+
+This is a sample text file used to verify the performance, compression ratio, and speed of the Dynamic File Compression Utility.
+Huffman Coding is a greedy algorithm designed for lossless data compression. 
+Huffman Coding works by analyzing character frequency in a text payload:
+- It assigns shorter codes to characters that appear more frequently (like space, 'e', 't', 'a').
+- It assigns longer codes to characters that appear less frequently (like 'q', 'z', 'x').
+
+This file is populated with repeating lines to showcase compression:
+Log entry: User 102 logged in. Status: OK. Response time: 12ms.
+Log entry: User 105 logged in. Status: OK. Response time: 15ms.
+Log entry: User 110 logged out. Status: OK. Response time: 8ms.
+Log entry: User 102 logged in. Status: OK. Response time: 12ms.
+Log entry: User 105 logged in. Status: OK. Response time: 15ms.
+Log entry: User 110 logged out. Status: OK. Response time: 8ms.
+Log entry: User 102 logged in. Status: OK. Response time: 12ms.
+Log entry: User 105 logged in. Status: OK. Response time: 15ms.
+Log entry: User 110 logged out. Status: OK. Response time: 8ms.
+Log entry: User 102 logged in. Status: OK. Response time: 12ms.
+Log entry: User 105 logged in. Status: OK. Response time: 15ms.
+Log entry: User 110 logged out. Status: OK. Response time: 8ms.
+
+The end of the file has been reached. Data integrity is confirmed using SHA-256 digests.

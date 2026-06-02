@@ -1,0 +1,15 @@
+{
+  "source": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\Dynamic-File-Compression-Utility\\input_files\\sample_text.txt",
+  "output": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\Dynamic-File-Compression-Utility\\input_files\\sample_text.txt.zst",
+  "codec": "zstd",
+  "level": 8,
+  "chunk": 4194304,
+  "dict_id": null,
+  "dict_size": 0,
+  "sha256": "1618fe717f25a16f42a8d9eee5adf85cff6f059d1ef5c2533f4825d636becfc9",
+  "orig_bytes": 1481,
+  "out_bytes": 471,
+  "compression_ratio": 0.31802835921674544,
+  "duration_seconds": 0.009289741516113281,
+  "timestamp": "2026-06-02 20:39:11"
+}
